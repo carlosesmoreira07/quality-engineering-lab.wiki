@@ -1,5 +1,3 @@
-# Arquitetura e Capacidades
-
 ## Visão da solução
 
 ```text

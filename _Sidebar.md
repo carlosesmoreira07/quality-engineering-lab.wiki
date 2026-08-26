@@ -17,7 +17,7 @@
 
 ### Aprofunde
 
-- [IA aplicada a QE](IA-aplicada-a-QE)
+- [IA aplicada à QE](IA-aplicada-a-QE)
 - [Experimentos Controlados](Experimentos-Controlados)
-- [Decisões de Arquitetura](Decisoes-de-Arquitetura)
 - [Como Executar](Como-Executar)
+- [Decisões de Arquitetura](Decisoes-de-Arquitetura)

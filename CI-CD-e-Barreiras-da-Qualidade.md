@@ -1,5 +1,3 @@
-# CI/CD e Barreiras da Qualidade
-
 ## Dois momentos, duas decisões
 
 ### Antes do merge: Quality Gate

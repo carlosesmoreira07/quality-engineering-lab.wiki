@@ -1,5 +1,3 @@
-# Controles e Evidências
-
 ## Do risco à decisão
 
 Cada validação deve responder quatro perguntas:
